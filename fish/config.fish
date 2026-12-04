@@ -1,25 +1,19 @@
-# fnm
-if status is-interactive
-  set -gx PATH "/Users/kirill/.local/state/fnm_multishells/32147_1795638021411/bin" $PATH;
-  set -gx FNM_MULTISHELL_PATH "/Users/kirill/.local/state/fnm_multishells/32147_1795638021411";
-  set -gx FNM_VERSION_FILE_STRATEGY "local";
-  set -gx FNM_DIR "/Users/kirill/.local/share/fnm";
-  set -gx FNM_LOGLEVEL "info";
-  set -gx FNM_NODE_DIST_MIRROR "https://nodejs.org/dist";
-  set -gx FNM_COREPACK_ENABLED "false";
-  set -gx FNM_RESOLVE_ENGINES "true";
-  set -gx FNM_ARCH "arm64";
-end
-
 # bun
-set --export BUN_INSTALL "$HOME/.bun"
-set --export PATH $BUN_INSTALL/bin $PATH
+set -gx BUN_INSTALL "$HOME/.bun"
+set -gx PATH $BUN_INSTALL/bin $PATH
 
-# aliases
+# Disable directory abbreviation
+set -g fish_prompt_pwd_dir_length 0
+
+# fish_git_prompt
+set -g __fish_git_prompt_showdirtystate 1
+set -g __fish_git_prompt_showuntrackedfiles 1
+set -g __fish_git_prompt_showstashstate 1
+set -g __fish_git_prompt_showcolorhints 1
+
+# Aliases
+alias gb="git branch"
+alias gco="git checkout"
+alias gc="git commit"
 
 alias l="ls -la"
-
-alias gb="git branch"
-alias gc="git commit"
-alias gp="git push"
-alias gco="git checkout"
