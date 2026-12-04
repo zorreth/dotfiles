@@ -2,7 +2,7 @@
 
 This repository includes my configuration files for **neovim**, **fish**, **kitty** and possibly more.
 
-Install them using make: _(Be careful as it might replace your current configuration.)_
+Install them using make:
 
 ```bash
 # Clone and enter the repository
@@ -13,7 +13,7 @@ cd dotfiles
 make
 ```
 
-This should add necessary symlinks to your ~/.config directory.
+This should add necessary symlinks to your `~/.config` directory.
 
 Remove them using:
 
