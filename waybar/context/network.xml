@@ -3,11 +3,6 @@
   <object class="GtkMenu" id="menu">
     <child>
       <object class="GtkMenuItem" id="action-1">
-        <property name="label">Toggle on/off</property>
-      </object>
-    </child>
-    <child>
-      <object class="GtkMenuItem" id="action-2">
         <property name="label">nmtui</property>
       </object>
     </child>

@@ -172,8 +172,7 @@
     "menu": "on-click-right",
     "menu-file": "~/.config/waybar/context/network.xml",
     "menu-actions": {
-      "action-1": "~/.local/bin/toggle_rofi ~/.config/rofi/bin/wifi &",
-      "action-2": "mmsg dispatch spawn, alacritty -e nmtui"
+      "action-1": "hyprctl eval \"hl.exec_cmd('kitty nmtui')\""
     }
   },
   "bluetooth": {
@@ -255,9 +254,10 @@
     "menu": "on-click-right",
     "menu-file": "~/.config/waybar/context/ctlcenter.xml",
     "menu-actions": {
-      "action-1": "hyprctl eval \"hl.exec_cmd('alacritty -e htop')\"",
-      "action-2-1": "hyprctl eval \"hl.exec_cmd('shutdown now')\"",
-      "action-2": "hyprctl reload"
+      "action-1": "hyprctl eval \"hl.exec_cmd('kitty htop')\"",
+      "action-2": "hyprctl reload",
+      "action-3": "hyprctl eval \"hl.exec_cmd('loginctl suspend')\"",
+      "action-4": "hyprctl eval \"hl.exec_cmd('shutdown now')\""
     }
   },
   "custom/arrow-left": {
