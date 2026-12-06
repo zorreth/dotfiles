@@ -54,7 +54,7 @@
     "orientation": "horizontal",
     "modules": [
       "group/right-hidden",
-      "custom/ctlcenter"
+      "custom/power"
     ]
   },
   "hyprland/workspaces": {
@@ -248,16 +248,16 @@
       "power-saver": ""
     }
   },
-  "custom/ctlcenter": {
+  "custom/power": {
     "tooltip": false,
-    "format": "",
+    "format": "⏻",
     "menu": "on-click-right",
-    "menu-file": "~/.config/waybar/context/ctlcenter.xml",
+    "menu-file": "~/.config/waybar/context/power.xml",
     "menu-actions": {
-      "action-1": "hyprctl eval \"hl.exec_cmd('kitty htop')\"",
-      "action-2": "hyprctl reload",
-      "action-3": "hyprctl eval \"hl.exec_cmd('loginctl suspend')\"",
-      "action-4": "hyprctl eval \"hl.exec_cmd('shutdown now')\""
+      "shutdown": "shutdown now",
+      "reboot": "reboot",
+      "suspend": "loginctl suspend",
+      "hibernate": "loginctl hibernate"
     }
   },
   "custom/arrow-left": {
