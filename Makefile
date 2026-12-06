@@ -1,4 +1,4 @@
-PACKAGES := nvim kitty fish
+PACKAGES := nvim kitty fish hypr waybar
 
 CONFIG_DIR := $(HOME)/.config
 DOTFILES_DIR := $(CURDIR)
