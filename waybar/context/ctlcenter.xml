@@ -3,16 +3,21 @@
   <object class="GtkMenu" id="menu">
     <child>
       <object class="GtkMenuItem" id="action-1">
-        <property name="label">Process manager</property>
+        <property name="label">View processes</property>
       </object>
     </child>
     <child>
       <object class="GtkMenuItem" id="action-2">
+        <property name="label">Reload Hyprland</property>
+      </object>
+    </child>
+    <child>
+      <object class="GtkMenuItem">
         <child>
-          <object class="GtkMenuItem" id="action-2-1">
-            <property name="label">Sleep</property>
+          <object class="GtkMenuItem" id="action-3">
+            <property name="label">󰒲 Sleep</property>
           </object>
-          <object class="GtkMenuItem" id="action-2-2">
+          <object class="GtkMenuItem" id="action-4">
             <property name="label"> Shutdown</property>
           </object>
         </child>
