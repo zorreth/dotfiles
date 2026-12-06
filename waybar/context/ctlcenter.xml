@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <object class="GtkMenu" id="menu">
+    <child>
+      <object class="GtkMenuItem" id="action-1">
+        <property name="label">Process manager</property>
+      </object>
+    </child>
+    <child>
+      <object class="GtkMenuItem" id="action-2">
+        <child>
+          <object class="GtkMenuItem" id="action-2-1">
+            <property name="label">Sleep</property>
+          </object>
+          <object class="GtkMenuItem" id="action-2-2">
+            <property name="label"> Shutdown</property>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>
