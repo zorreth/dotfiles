@@ -14,6 +14,9 @@ set -g __fish_git_prompt_showcolorhints 1
 # openvpn
 set -gx PATH /opt/homebrew/opt/openvpn/sbin $PATH
 
+# GPG
+set -gx GPG_TTY $(tty)
+
 # Aliases
 alias gb="git branch"
 alias gco="git checkout"
