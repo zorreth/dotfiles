@@ -3,18 +3,8 @@
   "position": "top",
   "height": 24,
   "margin": "5 0",
-  "modules-left": [
-    "group/left-hidden-top",
-    "group/left"
-  ],
-  "modules-center": [
-    "clock"
-  ],
-  "modules-right": [
-    "group/right",
-    "group/right-hidden-top"
-  ],
-  "include": [
-    "~/.config/waybar/modules.jsonc"
-  ]
+  "modules-left": ["group/left"],
+  "modules-center": ["clock"],
+  "modules-right": ["group/right"],
+  "include": ["~/.config/waybar/modules.jsonc"]
 }
