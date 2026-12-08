@@ -1,22 +1,18 @@
 {
+  "group/load": {
+    "orientation": "horizontal",
+    "modules": ["cpu", "memory", "temperature"]
+  },
   "group/left": {
     "orientation": "horizontal",
     "modules": ["hyprland/workspaces", "mpris"]
   },
   "group/right": {
     "orientation": "horizontal",
-    "modules": [
-      "bluetooth",
-      "group/group-volume",
-      "group/group-backlight",
-      "network",
-      "battery"
-    ]
+    "modules": ["bluetooth", "pulseaudio", "backlight", "network", "battery"]
   },
   "hyprland/workspaces": {
     "format": "{icon}",
-    "on-scroll-down": "hyprctl dispatch \"hl.dsp.focus({workspace = 'e+1'}\")",
-    "on-scroll-up": "hyprctl dispatch \"hl.dsp.focus({workspace = 'e-1'}\")",
     "persistent-workspaces": {
       "*": 5
     },
@@ -27,9 +23,6 @@
       "empty": ""
     }
   },
-  "hyprland/window": {
-    "max-length": 45
-  },
   "cpu": {
     "interval": 30,
     "format": " {usage}%",
@@ -38,16 +31,6 @@
       "warning": 80,
       "critical": 90
     }
-  },
-  "tray": {
-    "icon-size": 13,
-    "spacing": 12,
-    "cursor": true
-  },
-  "load": {
-    "interval": 30,
-    "format": " {load1}%",
-    "cursor": true
   },
   "memory": {
     "interval": 10,
@@ -92,17 +75,6 @@
       ]
     }
   },
-  "pulseaudio/slider": {
-    "min": 0,
-    "max": 100,
-    "cursor": true,
-    "on-click-right": "hyprctl eval \"hl.exec_cmd('pavucontrol -t 4')\""
-  },
-  "backlight/slider": {
-    "min": 5,
-    "max": 100,
-    "cursor": true
-  },
   "network": {
     "interval": 10,
     "format-disabled": "",
@@ -112,12 +84,7 @@
     "tooltip-format": "{essid}\n\nFrequency: {frequency}GHz\nStrength: {signalStrength}%\n\n{bandwidthUpBytes}   {bandwidthDownBytes}",
     "tooltip-format-ethernet": "{bandwidthUpBytes}   {bandwidthDownBytes}",
     "tooltip-format-disconnected": "No network connection!",
-    "tooltip-format-disabled": "No network connection!",
-    "menu": "on-click-right",
-    "menu-file": "~/.config/waybar/context/network.xml",
-    "menu-actions": {
-      "action-1": "hyprctl eval \"hl.exec_cmd('kitty nmtui')\""
-    }
+    "tooltip-format-disabled": "No network connection!"
   },
   "bluetooth": {
     "format": "{}",
@@ -128,9 +95,7 @@
     "format-connected-battery": "{device_alias}",
     "tooltip-format": "{device_enumerate}",
     "tooltip-format-enumerate-connected": "{device_alias}",
-    "tooltip-format-enumerate-connected-battery": "{device_alias}   {device_battery_percentage}%",
-    "on-click": "~/.local/bin/toggle_bluetooth &",
-    "on-click-right": "hyprctl eval \"hl.exec_cmd('blueman-manager')\""
+    "tooltip-format-enumerate-connected-battery": "{device_alias}   {device_battery_percentage}%"
   },
   "battery": {
     "interval": 20,
@@ -147,35 +112,12 @@
   },
   "clock": {
     "interval": 60,
-    "tooltip": true,
-    "format": "{:%H:%M}",
-    "tooltip-format": "{:%Y-%m-%d}"
+    "format": "{:%H:%M}"
   },
   "mpris": {
     "format": "{artist} - {title}",
     "tooltip-format": "{album}",
     "format-paused": " {artist} - {title}",
-    "on-click": "playerctl play-pause",
-    "on-scroll-up": "playerctl previous",
-    "on-scroll-down": "playerctl next",
     "max-length": 45
-  },
-  "group/group-volume": {
-    "orientation": "horizontal",
-    "drawer": {
-      "transition-duration": 600,
-      "transition-left-to-right": true,
-      "reveal-delay": 450
-    },
-    "modules": ["pulseaudio", "pulseaudio/slider"]
-  },
-  "group/group-backlight": {
-    "orientation": "horizontal",
-    "drawer": {
-      "transition-duration": 600,
-      "transition-left-to-right": true,
-      "reveal-delay": 450
-    },
-    "modules": ["backlight", "backlight/slider"]
   }
 }
