@@ -1,31 +1,7 @@
 {
   "group/left": {
     "orientation": "horizontal",
-    "modules": [
-      "hyprland/workspaces",
-      "mpris"
-    ]
-  },
-  "group/left-hidden": {
-    "orientation": "horizontal",
-    "drawer": {
-      "transition-duration": 500,
-      "transition-left-to-right": false,
-      "click-to-reveal": true
-    },
-    "modules": [
-      "custom/arrow-right",
-      "battery",
-      "cpu",
-      "load"
-    ]
-  },
-  "group/left-hidden-top": {
-    "orientation": "horizontal",
-    "modules": [
-      "power-profiles-daemon",
-      "group/left-hidden"
-    ]
+    "modules": ["hyprland/workspaces", "mpris"]
   },
   "group/right": {
     "orientation": "horizontal",
@@ -34,27 +10,7 @@
       "group/group-volume",
       "group/group-backlight",
       "network",
-      "tray"
-    ]
-  },
-  "group/right-hidden": {
-    "orientation": "horizontal",
-    "drawer": {
-      "transition-duration": 500,
-      "transition-left-to-right": true,
-      "click-to-reveal": true
-    },
-    "modules": [
-      "custom/arrow-left",
-      "memory",
-      "temperature"
-    ]
-  },
-  "group/right-hidden-top": {
-    "orientation": "horizontal",
-    "modules": [
-      "group/right-hidden",
-      "custom/power"
+      "battery"
     ]
   },
   "hyprland/workspaces": {
@@ -105,24 +61,13 @@
     "interval": 10,
     "format": "{icon} {temperatureC}°",
     "critical-threshold": 90,
-    "format-icons": [
-      "",
-      "",
-      "",
-      "",
-      ""
-    ]
+    "format-icons": ["", "", "", "", ""]
   },
   "backlight": {
     "scroll-step": 2,
     "format": "{icon}",
     "tooltip-format": "{percent}%",
-    "format-icons": [
-      "󰃞",
-      "󰃝",
-      "󰃟",
-      "󰃠"
-    ]
+    "format-icons": ["󰃞", "󰃝", "󰃟", "󰃠"]
   },
   "pulseaudio": {
     "format": "{icon}",
@@ -168,7 +113,6 @@
     "tooltip-format-ethernet": "{bandwidthUpBytes}   {bandwidthDownBytes}",
     "tooltip-format-disconnected": "No network connection!",
     "tooltip-format-disabled": "No network connection!",
-    "on-click": "[[ $(nmcli radio wifi) == enabled ]] && nmcli radio wifi off || nmcli radio wifi on",
     "menu": "on-click-right",
     "menu-file": "~/.config/waybar/context/network.xml",
     "menu-actions": {
@@ -192,43 +136,20 @@
     "interval": 20,
     "full-at": 100,
     "tooltip": true,
-    "format-full": "",
     "format": "{icon} {capacity}%",
     "format-time": "{H}:{M:02}",
     "format-charging": " {capacity}% ({time})",
-    "format-icons": [
-      "󰁺",
-      "󰁻",
-      "󰁼",
-      "󰁽",
-      "󰁾",
-      "󰁿",
-      "󰂀",
-      "󰂂",
-      "󰁹"
-    ],
+    "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂂", "󰁹"],
     "states": {
       "warning": 30,
       "critical": 15
     }
   },
   "clock": {
-    "timezone": "Asia/Yekaterinburg",
-    "tooltip-format": "<tt><small>{calendar}</small></tt>",
-    "format-alt": "{:%H:%M %d %B %Y}",
-    "on-click-right": "hyprctl eval \"hl.exec_cmd('alacritty --class=peaclock -e peaclock')\"",
-    "calendar": {
-      "mode": "year",
-      "weeks-pos": "right",
-      "mode-mon-col": 3,
-      "format": {
-        "months": "<span color='#acb0d0'><b>{}</b></span>",
-        "weeks": "<span color='#7aa2f7'><b>W{}</b></span>",
-        "weekdays": "<span color='#e0af68'><b>{}</b></span>",
-        "days": "<span color='#acb0d0'><b>{}</b></span>",
-        "today": "<span color='#41a6b5'><b><u>{}</u></b></span>"
-      }
-    }
+    "interval": 60,
+    "tooltip": true,
+    "format": "{:%H:%M}",
+    "tooltip-format": "{:%Y-%m-%d}"
   },
   "mpris": {
     "format": "{artist} - {title}",
@@ -239,37 +160,6 @@
     "on-scroll-down": "playerctl next",
     "max-length": 45
   },
-  "power-profiles-daemon": {
-    "format": "{icon}",
-    "tooltip-format": "Power profile: {profile}",
-    "format-icons": {
-      "performance": "",
-      "balanced": "",
-      "power-saver": ""
-    }
-  },
-  "custom/power": {
-    "tooltip": false,
-    "format": "⏻",
-    "menu": "on-click-right",
-    "menu-file": "~/.config/waybar/context/power.xml",
-    "menu-actions": {
-      "shutdown": "shutdown now",
-      "reboot": "reboot",
-      "suspend": "loginctl suspend",
-      "hibernate": "loginctl hibernate"
-    }
-  },
-  "custom/arrow-left": {
-    "format": "",
-    "tooltip": false,
-    "cursor": true
-  },
-  "custom/arrow-right": {
-    "format": "",
-    "tooltip": false,
-    "cursor": true
-  },
   "group/group-volume": {
     "orientation": "horizontal",
     "drawer": {
@@ -277,10 +167,7 @@
       "transition-left-to-right": true,
       "reveal-delay": 450
     },
-    "modules": [
-      "pulseaudio",
-      "pulseaudio/slider"
-    ]
+    "modules": ["pulseaudio", "pulseaudio/slider"]
   },
   "group/group-backlight": {
     "orientation": "horizontal",
@@ -289,9 +176,6 @@
       "transition-left-to-right": true,
       "reveal-delay": 450
     },
-    "modules": [
-      "backlight",
-      "backlight/slider"
-    ]
+    "modules": ["backlight", "backlight/slider"]
   }
 }
