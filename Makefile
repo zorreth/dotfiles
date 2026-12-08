@@ -1,4 +1,4 @@
-PACKAGES := nvim kitty fish hypr waybar fastfetch
+PACKAGES := nvim kitty fish hypr waybar fastfetch dunst
 
 CONFIG_DIR := $(HOME)/.config
 DOTFILES_DIR := $(CURDIR)
