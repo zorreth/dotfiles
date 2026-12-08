@@ -1,0 +1,72 @@
+@define-color module-bg     rgba(8, 8, 11, 0.75);
+@define-color inactive      #787c99;
+@define-color fg            #acb0d0;
+@define-color workspace-fg  @fg;
+
+@define-color red           #f7768e;
+@define-color yellow        #e0af68;
+
+* {
+  min-height: 0;
+}
+
+#waybar {
+  font-family: "JetBrains Mono NF";
+  font-weight: 700;
+  background: transparent;
+  font-size: 14px;
+  color: @fg;
+}
+
+#mpris,
+#bluetooth,
+#pulseaudio,
+#backlight,
+#network,
+#battery,
+#cpu,
+#memory,
+#temperature {
+  padding: 0 8px;
+}
+
+#right,
+#left,
+#clock,
+#load {
+  padding: 6px 12px;
+  margin: 0 8px;
+  border-radius: 32px;
+  background: @module-bg;
+}
+
+#cpu.critical,
+#memory.critical,
+#battery.critical,
+#network.disabled,
+#temperature.critical,
+#network.disconnected,
+#power-profiles-daemon.performance {
+  color: @red;
+}
+
+#cpu.warning,
+#memory.warning,
+#battery.warning,
+#temperature.warning {
+  color: @yellow;
+}
+
+#workspaces button {
+  color: @workspace-fg;
+  padding: 0 2px;
+  margin: 0 2px;
+}
+
+#workspaces button:hover {
+  background: transparent;
+}
+
+#mpris.paused {
+  color: @inactive;
+}

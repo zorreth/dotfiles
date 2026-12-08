@@ -1,0 +1,9 @@
+{
+  "layer": "top",
+  "position": "top",
+  "margin": "4 0",
+  "modules-left": ["group/left"],
+  "modules-center": ["clock"],
+  "modules-right": ["group/load", "group/right"],
+  "include": ["~/.config/waybar/modules.jsonc"]
+}
