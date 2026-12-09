@@ -262,6 +262,7 @@ hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("kitty -e WallRizz -d ~/Pictures/wall
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
+hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m output -o ~/Pictures/screenshots"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))
