@@ -48,8 +48,9 @@ hl.on("hyprland.start", function()
   hl.exec_cmd('gsettings set org.gnome.desktop.interface color-scheme "prefer-dark"')
   hl.exec_cmd('gsettings set org.gnome.desktop.interface gtk-theme "adw-gtk3"')
 
-  hl.exec_cmd("hyprpaper")
-  hl.exec_cmd("sleep 1 && WallRizz -r -d $HOME/Pictures/wallpapers/")
+  hl.exec_cmd("dunst")
+
+  hl.exec_cmd("sleep 1 && WallRizz -r -d $HOME/.config/hypr/wallpapers/")
 end)
 
 -------------------------------
@@ -235,7 +236,7 @@ hl.config({
 
     follow_mouse = 1,
 
-    sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
+    sensitivity = -0.1, -- -1.0 - 1.0, 0 means no modification.
 
     touchpad = {
       natural_scroll = true,
@@ -258,7 +259,7 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
-hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("kitty -e WallRizz -d ~/Pictures/wallpapers/"))
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("kitty -e WallRizz -d $HOME/.config/hypr/wallpapers/"))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
