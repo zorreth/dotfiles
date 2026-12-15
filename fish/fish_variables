@@ -20,3 +20,4 @@ SETUVAR fish_pager_color_description:565f89
 SETUVAR fish_pager_color_prefix:7dcfff
 SETUVAR fish_pager_color_progress:565f89
 SETUVAR fish_pager_color_selected_background:\x2d\x2dbackground\x3d33467c
+SETUVAR fish_user_paths:/opt/homebrew/opt/openvpn/sbin\x1e/Users/kirill/\x2ebun/bin\x1e/Users/kirill/\x2ecargo/bin
