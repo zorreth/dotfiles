@@ -1,6 +1,6 @@
 # dotfiles
 
-This repository includes my configuration files for **neovim**, **fish**, **kitty** and possibly more.
+This repository includes my configuration files for **neovim**, **fish**, **kitty** & more.
 
 Install them using make:
 
