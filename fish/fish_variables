@@ -1,6 +1,7 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
 SETUVAR --export TOKYONIGHT:night
+SETUVAR __fish_initialized:4300
 SETUVAR fish_color_autosuggestion:565f89
 SETUVAR fish_color_command:7dcfff
 SETUVAR fish_color_comment:565f89
@@ -20,3 +21,4 @@ SETUVAR fish_pager_color_description:565f89
 SETUVAR fish_pager_color_prefix:7dcfff
 SETUVAR fish_pager_color_progress:565f89
 SETUVAR fish_pager_color_selected_background:\x2d\x2dbackground\x3d33467c
+SETUVAR fish_user_paths:/home/kirill/\x2ecargo/bin
