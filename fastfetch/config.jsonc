@@ -4,7 +4,7 @@
     "type": "small",
     "padding": {
       "top": 1,
-      "left": 2
+      "left": 3
     }
   },
   "display": {
@@ -51,6 +51,14 @@
       "key": " memory",
       "keyColor": "33"
     },
-    "break"
+    {
+      "type": "de",
+      "key": " de    ",
+      "keyColor": "33"
+    },
+    {
+      "type": "colors",
+      "symbol": "circle"
+    }
   ]
 }
