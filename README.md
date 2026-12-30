@@ -10,7 +10,7 @@ git clone https://github.com/zorreth/dotfiles
 cd dotfiles
 
 # Create symlinks
-fish ./install.fish
+fish ./dotfiles.fish
 ```
 
 This should create package symlinks in your `~/.config` directory.
@@ -18,5 +18,5 @@ This should create package symlinks in your `~/.config` directory.
 To remove the installed symlinks, use:
 
 ```bash
-fish ./uninstall.fish
+fish ./dotfiles.fish unlink
 ```
